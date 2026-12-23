@@ -1,0 +1,631 @@
+# ============================================================
+# 18 Bậc Cần Câu Soracauca v5.1.4
+# 15 bậc chế trên bàn 3x3 Vanilla + 3 Cần Siêu Cấp (Bậc 16–18) độc quyền bàn 4x4 (/ca craft),
+# mỗi cần có công dụng, kỹ năng & hiệu ứng cầm tay riêng biệt
+# ============================================================
+
+rods:
+  wood:
+    display-name: "<#A67B5B>Cần Câu Gỗ"
+    tier: 1
+    max-damage: 50
+    max-safe-weight-kg: 50.0
+    pull-power: 1.0
+    tension-resist: 1.0
+    giant-chance: 0.02
+    bite-speed-bonus: 0.0
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_wood"
+    hold-effects:
+      - "SPEED:0"
+    recipe-type: "SHAPED"
+    shape:
+      - "  P"
+      - " PS"
+      - "P S"
+    ingredients:
+      P: "TAG:PLANKS"
+      S: "STRING"
+
+  stone:
+    display-name: "<#9E9E9E>Cần Câu Đá"
+    tier: 2
+    max-damage: 110
+    max-safe-weight-kg: 250.0
+    pull-power: 1.3
+    tension-resist: 1.12
+    giant-chance: 0.03
+    bite-speed-bonus: 0.05
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_stone"
+    hold-effects:
+      - "HASTE:0"
+    recipe-type: "SHAPED"
+    shape:
+      - "  C"
+      - " CS"
+      - "C S"
+    ingredients:
+      C: "COBBLESTONE"
+      S: "STRING"
+
+  copper:
+    display-name: "<#E07A5F>Cần Câu Đồng Lôi Điện"
+    tier: 3
+    max-damage: 180
+    max-safe-weight-kg: 700.0
+    pull-power: 1.7
+    tension-resist: 1.22
+    giant-chance: 0.04
+    bite-speed-bonus: 0.12
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_copper"
+    hold-effects:
+      - "SPEED:0"
+      - "HASTE:0"
+    recipe-type: "SHAPED"
+    shape:
+      - " LS"
+      - " CS"
+      - "C  "
+    ingredients:
+      L: "LIGHTNING_ROD"
+      C: "COPPER_BLOCK"
+      S: "STRING"
+
+  iron:
+    display-name: "<#E0E0E0>Cần Câu Sắt Gia Cố"
+    tier: 4
+    max-damage: 280
+    max-safe-weight-kg: 1500.0
+    pull-power: 2.1
+    tension-resist: 1.35
+    giant-chance: 0.055
+    bite-speed-bonus: 0.14
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_iron"
+    hold-effects:
+      - "RESISTANCE:0"
+    recipe-type: "SHAPED"
+    shape:
+      - " BS"
+      - " BS"
+      - "I S"
+    ingredients:
+      B: "IRON_BLOCK"
+      I: "IRON_INGOT"
+      S: "STRING"
+
+  gold:
+    display-name: "<#FFD54F>Cần Câu Vàng Hoàng Kim"
+    tier: 5
+    max-damage: 240
+    max-safe-weight-kg: 3000.0
+    pull-power: 2.5
+    tension-resist: 1.30
+    giant-chance: 0.07
+    bite-speed-bonus: 0.35
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_gold"
+    hold-effects:
+      - "LUCK:1"
+    recipe-type: "SHAPED"
+    shape:
+      - " GS"
+      - " GS"
+      - "C S"
+    ingredients:
+      G: "GOLD_BLOCK"
+      C: "CLOCK"
+      S: "STRING"
+
+  amethyst:
+    display-name: "<#C084FC>Cần Câu Thạch Anh Biển"
+    tier: 6
+    max-damage: 420
+    max-safe-weight-kg: 5000.0
+    pull-power: 2.9
+    tension-resist: 1.48
+    giant-chance: 0.085
+    bite-speed-bonus: 0.22
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_amethyst"
+    hold-effects:
+      - "WATER_BREATHING:0"
+      - "NIGHT_VISION:0"
+    recipe-type: "SHAPED"
+    shape:
+      - " PA"
+      - " AS"
+      - "N S"
+    ingredients:
+      P: "PRISMARINE_CRYSTALS"
+      A: "AMETHYST_BLOCK"
+      N: "NAUTILUS_SHELL"
+      S: "STRING"
+
+  emerald:
+    display-name: "<#34D399>Cần Câu Ngọc Lục Bảo"
+    tier: 7
+    max-damage: 580
+    max-safe-weight-kg: 8000.0
+    pull-power: 3.4
+    tension-resist: 1.62
+    giant-chance: 0.1
+    bite-speed-bonus: 0.25
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: false
+    item-model: "rod_emerald"
+    hold-effects:
+      - "LUCK:1"
+      - "HERO_OF_THE_VILLAGE:0"
+      - "REGENERATION:0"
+    recipe-type: "SHAPED"
+    shape:
+      - " TE"
+      - " ES"
+      - "X S"
+    ingredients:
+      T: "TOTEM_OF_UNDYING"
+      E: "EMERALD_BLOCK"
+      X: "EXPERIENCE_BOTTLE"
+      S: "STRING"
+
+  diamond:
+    display-name: "<#38BDF8>Cần Câu Kim Cương Hải Vương"
+    tier: 8
+    max-damage: 850
+    max-safe-weight-kg: 16000.0
+    pull-power: 4.0
+    tension-resist: 1.80
+    giant-chance: 0.12
+    bite-speed-bonus: 0.28
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_diamond"
+    hold-effects:
+      - "DOLPHINS_GRACE:0"
+      - "CONDUIT_POWER:0"
+      - "LUCK:1"
+    recipe-type: "SHAPED"
+    shape:
+      - " HD"
+      - " DS"
+      - "R S"
+    ingredients:
+      H: "HEART_OF_THE_SEA"
+      D: "DIAMOND_BLOCK"
+      R: "TRIDENT"
+      S: "STRING"
+
+  netherite:
+    display-name: "<#FF7043>Cần Câu Netherite Hỏa Ngục"
+    tier: 9
+    max-damage: 1400
+    max-safe-weight-kg: 45000.0
+    pull-power: 4.8
+    tension-resist: 2.45
+    giant-chance: 0.145
+    bite-speed-bonus: 0.32
+    can-fish-lava: true
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_netherite"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "STRENGTH:1"
+      - "LUCK:1"
+    recipe-type: "SHAPED"
+    shape:
+      - "TNB"
+      - " NS"
+      - "G S"
+    ingredients:
+      T: "NETHERITE_UPGRADE_SMITHING_TEMPLATE"
+      N: "NETHERITE_BLOCK"
+      B: "BLAZE_ROD"
+      G: "GHAST_TEAR"
+      S: "STRING"
+
+  celestial:
+    display-name: "<#FDE047>Cần Câu Thái Cực Thần Long"
+    tier: 10
+    max-damage: 2500
+    max-safe-weight-kg: 1000000.0
+    pull-power: 5.8
+    tension-resist: 2.80
+    giant-chance: 0.18
+    bite-speed-bonus: 0.40
+    can-fish-lava: true
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_celestial"
+    hold-effects:
+      - "STRENGTH:1"
+      - "FIRE_RESISTANCE:0"
+      - "DOLPHINS_GRACE:0"
+      - "RESISTANCE:0"
+      - "LUCK:2"
+    recipe-type: "SHAPED"
+    shape:
+      - "ENE"
+      - "KNS"
+      - "D S"
+    ingredients:
+      E: "END_CRYSTAL"
+      N: "NETHERITE_BLOCK"
+      K: "HEAVY_CORE"
+      D: "DRAGON_BREATH"
+      S: "STRING"
+
+  void_ender:
+    display-name: "<#C084FC><bold>Cần Câu Hư Không The End"
+    tier: 11
+    max-damage: 3200
+    max-safe-weight-kg: 1000000.0
+    pull-power: 6.8
+    tension-resist: 3.15
+    giant-chance: 0.20
+    bite-speed-bonus: 0.45
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_ender"
+    hold-effects:
+      - "SLOW_FALLING:0"
+      - "STRENGTH:1"
+      - "RESISTANCE:0"
+      - "NIGHT_VISION:0"
+      - "LUCK:2"
+    recipe-type: SHAPED
+    shape:
+      - "DFC"
+      - "SRT"
+      - "S T"
+    ingredients:
+      D: "DRAGON_HEAD"
+      F: "CHORUS_FLOWER"
+      C: "END_CRYSTAL"
+      S: "TAG:SHULKER_BOXES"
+      R: "END_ROD"
+      T: "STRING"
+
+  tidecaller:
+    display-name: "<#38BDF8><bold>Cần Hải Triều Thần Bí"
+    tier: 12
+    max-damage: 3400
+    max-safe-weight-kg: 1000000.0
+    pull-power: 7.0
+    tension-resist: 3.35
+    giant-chance: 0.21
+    bite-speed-bonus: 0.48
+    can-fish-lava: false
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_tidecaller"
+    hold-effects:
+      - "CONDUIT_POWER:0"
+      - "DOLPHINS_GRACE:0"
+      - "WATER_BREATHING:0"
+      - "RESISTANCE:0"
+      - "LUCK:2"
+    recipe-type: "SHAPED"
+    shape:
+      - "PHT"
+      - "FAS"
+      - "P S"
+    ingredients:
+      P: "PRISMARINE_CRYSTALS"
+      H: "HEART_OF_THE_SEA"
+      T: "TRIDENT"
+      F: "MAT:ancient_fin"
+      A: "MAT:ocean_pearl"
+      S: "STRING"
+
+  pyro_dragon:
+    display-name: "<#FB7185><bold>Cần Hỏa Long Địa Ngục"
+    tier: 13
+    max-damage: 3600
+    max-safe-weight-kg: 1000000.0
+    pull-power: 7.2
+    tension-resist: 3.50
+    giant-chance: 0.21
+    bite-speed-bonus: 0.48
+    can-fish-lava: true
+    can-fish-void: false
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_pyro_dragon"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "STRENGTH:1"
+      - "RESISTANCE:1"
+      - "HASTE:1"
+      - "LUCK:2"
+    recipe-type: "SHAPED"
+    shape:
+      - "NBN"
+      - "FCS"
+      - "M S"
+    ingredients:
+      N: "NETHERITE_INGOT"
+      B: "BLAZE_ROD"
+      F: "MAT:boss_fang"
+      C: "MAT:infernal_core"
+      M: "MAGMA_CREAM"
+      S: "STRING"
+
+  nebula_astral:
+    display-name: "<#A855F7><bold>Cần Tinh Vân Hư Không"
+    tier: 14
+    max-damage: 3800
+    max-safe-weight-kg: 1000000.0
+    pull-power: 7.4
+    tension-resist: 3.70
+    giant-chance: 0.22
+    bite-speed-bonus: 0.50
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_nebula_astral"
+    hold-effects:
+      - "SLOW_FALLING:0"
+      - "NIGHT_VISION:0"
+      - "STRENGTH:1"
+      - "RESISTANCE:1"
+      - "LUCK:2"
+    recipe-type: "SHAPED"
+    shape:
+      - "DCE"
+      - "FVS"
+      - "E S"
+    ingredients:
+      D: "DRAGON_HEAD"
+      C: "END_CRYSTAL"
+      E: "CHORUS_FRUIT"
+      F: "MAT:ancient_fin"
+      V: "MAT:void_crystal"
+      S: "STRING"
+
+  myriad_sovereign:
+    display-name: "<#FACC15><bold>Cần Vạn Ngư Thần Khí"
+    tier: 15
+    max-damage: 5000
+    max-safe-weight-kg: 1000000.0
+    pull-power: 8.2
+    tension-resist: 4.10
+    giant-chance: 0.22
+    bite-speed-bonus: 0.55
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: false
+    can-catch-nether-star: true
+    item-model: "rod_myriad_sovereign"
+    hold-effects:
+      - "STRENGTH:2"
+      - "RESISTANCE:1"
+      - "FIRE_RESISTANCE:0"
+      - "SLOW_FALLING:0"
+      - "CONDUIT_POWER:0"
+      - "LUCK:3"
+    recipe-type: "SHAPED"
+    shape:
+      - "OTV"
+      - "FIS"
+      - "A S"
+    ingredients:
+      O: "MAT:ocean_pearl"
+      T: "TRIDENT"
+      V: "MAT:void_crystal"
+      F: "MAT:boss_fang"
+      I: "MAT:infernal_core"
+      A: "MAT:ancient_fin"
+      S: "STRING"
+
+  abyssal_leviathan:
+    display-name: "<gradient:#06B6D4:#3B82F6><bold>Cần Thâm Hải Thủy Đế</bold></gradient>"
+    tier: 16
+    max-damage: 6500
+    max-safe-weight-kg: 1000000.0
+    pull-power: 9.0
+    tension-resist: 4.60
+    giant-chance: 0.25
+    bite-speed-bonus: 0.60
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_myriad_sovereign"
+    hold-effects:
+      - "CONDUIT_POWER:0"
+      - "DOLPHINS_GRACE:1"
+      - "STRENGTH:2"
+      - "RESISTANCE:1"
+      - "FIRE_RESISTANCE:0"
+      - "LUCK:3"
+    recipe-type: "CRAFT4X4"
+    builtin-enchants:
+      lure: 4
+      unbreaking: 4
+      luck_of_the_sea: 4
+      mending: 1
+    shape: []
+    ingredients: {}
+
+  solar_cataclysm:
+    display-name: "<gradient:#F97316:#EF4444><bold>Cần Nhật Thực Hỏa Thần</bold></gradient>"
+    tier: 17
+    max-damage: 8000
+    max-safe-weight-kg: 1000000.0
+    pull-power: 9.8
+    tension-resist: 5.10
+    giant-chance: 0.28
+    bite-speed-bonus: 0.65
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_myriad_sovereign"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "STRENGTH:2"
+      - "RESISTANCE:1"
+      - "HASTE:2"
+      - "SPEED:1"
+      - "LUCK:4"
+    recipe-type: "CRAFT4X4"
+    builtin-enchants:
+      lure: 5
+      unbreaking: 4
+      luck_of_the_sea: 5
+      mending: 1
+    shape: []
+    ingredients: {}
+
+  eternal_genesis:
+    display-name: "<gradient:#FDE047:#E879F9><bold>★ Cần Sáng Thế Vạn Ngư ★</bold></gradient>"
+    tier: 18
+    max-damage: 10000
+    max-safe-weight-kg: 1000000.0
+    pull-power: 11.0
+    tension-resist: 5.80
+    giant-chance: 0.32
+    bite-speed-bonus: 0.70
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_myriad_sovereign"
+    hold-effects:
+      - "STRENGTH:3"
+      - "RESISTANCE:2"
+      - "FIRE_RESISTANCE:0"
+      - "SLOW_FALLING:0"
+      - "CONDUIT_POWER:0"
+      - "HASTE:2"
+      - "LUCK:5"
+    recipe-type: "CRAFT4X4"
+    builtin-enchants:
+      lure: 5
+      unbreaking: 5
+      luck_of_the_sea: 5
+      mending: 1
+    shape: []
+    ingredients: {}
+
+  storm_sovereign:
+    display-name: "<#38BDF8><bold>Cần Lôi Đế Cuồng Phong (Bậc 19)"
+    tier: 19
+    max-damage: 13000
+    max-safe-weight-kg: 45000000.0
+    pull-power: 12.2
+    tension-resist: 6.40
+    giant-chance: 0.36
+    bite-speed-bonus: 0.74
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_storm_sovereign"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "WATER_BREATHING:0"
+      - "RESISTANCE:2"
+      - "STRENGTH:1"
+      - "SPEED:1"
+    recipe-type: "CRAFT4X4"
+    shape: []
+    ingredients: {}
+    builtin-enchants:
+      lure: 5
+      unbreaking: 6
+      luck_of_the_sea: 5
+      mending: 1
+
+  kraken_emperor:
+    display-name: "<#A855F7><bold>Cần Thâm Hải Bạch Tuộc Đế (Bậc 20)"
+    tier: 20
+    max-damage: 16500
+    max-safe-weight-kg: 75000000.0
+    pull-power: 13.5
+    tension-resist: 7.10
+    giant-chance: 0.40
+    bite-speed-bonus: 0.78
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_kraken_emperor"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "WATER_BREATHING:0"
+      - "CONDUIT_POWER:0"
+      - "RESISTANCE:2"
+      - "STRENGTH:2"
+      - "DOLPHINS_GRACE:0"
+    recipe-type: "CRAFT4X4"
+    shape: []
+    ingredients: {}
+    builtin-enchants:
+      lure: 6
+      unbreaking: 6
+      luck_of_the_sea: 6
+      mending: 1
+
+  sea_guardian_relic:
+    display-name: "<#FACC15><bold>★ Cần Thánh Vật Hải Thần ★ (Bậc 21)"
+    tier: 21
+    max-damage: 22000
+    max-safe-weight-kg: 120000000.0
+    pull-power: 15.0
+    tension-resist: 8.00
+    giant-chance: 0.45
+    bite-speed-bonus: 0.82
+    can-fish-lava: true
+    can-fish-void: true
+    can-use-skills: true
+    can-catch-nether-star: true
+    item-model: "rod_sea_guardian_relic"
+    hold-effects:
+      - "FIRE_RESISTANCE:0"
+      - "WATER_BREATHING:0"
+      - "CONDUIT_POWER:0"
+      - "RESISTANCE:2"
+      - "STRENGTH:2"
+      - "SPEED:1"
+      - "REGENERATION:0"
+    recipe-type: "CRAFT4X4"
+    shape: []
+    ingredients: {}
+    builtin-enchants:
+      lure: 6
+      unbreaking: 7
+      luck_of_the_sea: 6
+      mending: 1

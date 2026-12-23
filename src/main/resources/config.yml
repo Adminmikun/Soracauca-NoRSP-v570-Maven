@@ -1,0 +1,310 @@
+# ============================================================
+# Soracauca - Cấu hình chính (Bản Không Resource Pack)
+# ============================================================
+
+edition: "NO_RSP"
+
+resource-pack:
+  enabled: false
+  namespace: "soracauca"
+
+fishing:
+  # Kiểm tra vùng nước tối thiểu để câu được cá từ bậc Bò trở lên (chống farm hồ 1x1)
+  open-water-check: true
+  min-open-water-radius: 3
+  # Cá dưới ngưỡng cân nặng này sẽ câu nhanh như Vanilla
+  boss-min-weight-kg: 1.0
+  # Thời gian căng dây chạm 100% trước khi đứt dây (giây)
+  max-overtension-seconds: 1.5
+  # Giới hạn độ dài dây cước tối đa (block, 30 - 50 block, mặc định 42). >85% cảnh báo đỏ, >100% đứt dây mất cá ngay
+  line-max-length-blocks: 42.0
+  # Cá nằm giãy trên bờ sau khi câu lên (giây)
+  catch-showcase-seconds: 3.5
+  # Thông báo toàn server từ bậc kích thước này trở lên (COW, GOLEM, GHAST, DRAGON)
+  broadcast-min-tier: "GHAST"
+
+rhythm:
+  # Nhịp chuẩn 1 giây/lần click (chừa biên độ ping 4G/Pojav/Bedrock từ 750ms trở lên)
+  min-interval-ms: 480
+  # Lọc gói đúp < 120ms (tránh Bedrock/offhand bị tính spam oan)
+  duplicate-filter-ms: 120
+  # Số lần spam tối đa trước khi đứt cước ("Ôi thôi đứt cước rồi!")
+  max-spam-strikes: 3
+  # Hệ số thời gian đếm ngược (1.0 = 5 click có ~8.75s, nằm trong khung 7s-10s)
+  time-limit-multiplier: 1.0
+
+combat:
+  # Cho phép cá khổng lồ phản công / cắn người chơi
+  bite-enabled: true
+  # Xác suất cá tấn công mỗi chu kỳ (2.6s) — tăng độ khó & giảm tỉ lệ câu dễ
+  bite-chance: 0.58
+  # true = cá khủng có thể gây sát thương giết chết người chơi thật (đổi false nếu muốn an toàn)
+  lethal-bite: true
+  # Sát thương cú táp của cá (HP, 2 HP = 1 tim)
+  bite-base-damage: 7.5
+  bite-scale-multiplier: 1.15
+  bite-max-damage: 18.0
+  # Phá độ bền giáp nhanh hơn khi người chơi mặc giáp bị cá khủng tấn công
+  armor-shred-enabled: true
+  armor-shred-bite: 14
+  armor-shred-sonic: 22
+  armor-shred-drag: 10
+  # Xác suất cá giật đứt cước khi dây quá căng (>=85%) hoặc giật lúc cá nổi điên
+  line-snap-chance: 0.08
+  enraged-pull-snap-chance: 0.25
+  # Chiêu Boss tụ khí phát chấn khí (hiệu ứng sóng âm) dành riêng cho Boss cá (Đại Thủy Quái / Sao Nether trở lên)
+  sonic-boom-enabled: true
+  sonic-boom-damage: 13.5
+  # Khi hết thời gian đếm ngược: tỉ lệ bị cá lôi xuống nước (0.50 = 50% lôi xuống nước, 50% đứt cước)
+  timeout-drag-chance: 0.50
+  timeout-drag-damage: 8.0
+  # Cho phép Đại Thủy Quái / Vạn Cân lôi người chơi xuống nước rút oxy giữa trận
+  abyssal-drag-enabled: true
+  lethal-drown: true
+  # Cường độ lực kéo xuống nước (giữ mức an toàn với anti-cheat Vulcan & Bedrock)
+  drag-velocity-strength: 0.65
+  # Số lần bấm Nhảy/Tương tác để vùng thoát khi bị dìm giữa trận
+  drag-escape-clicks: 5
+  # Lượng oxy bị rút mỗi 2 tick khi bị dìm
+  drag-air-drain-per-cycle: 12
+  # Nếu có Water Breathing hoặc Conduit Power sẽ giảm 70% tốc độ rút oxy giữa trận
+  water-breathing-drain-multiplier: 0.30
+
+fatigue:
+  # Câu cá nặng sẽ làm tụt mạnh thanh đói (kéo cá khổng lồ gần cạn thanh đói)
+  enabled: true
+  # Giữ tối thiểu mức đói (2 = 1 đùi gà) để người chơi không chết đói ngay lập tức
+  min-food-level: 2
+
+held-fish:
+  # Cầm cá trên tay sẽ phóng to bằng entity cá thật kiểu Play Together
+  enabled: true
+  # Giới hạn scale tối đa khi cầm tay (mặc định 4.5, có thể tăng tới 16.0)
+  max-held-scale: 4.5
+  # Mặc định ẩn cá cầm tay với chính chủ nhân ở góc nhìn thứ nhất để tránh che màn hình
+  default-hide-from-self: false
+
+rename:
+  max-length: 32
+  allow-colors-permission: "soracauca.rename.color"
+  blocked-words:
+    - "admin"
+    - "ngậm sao nether"
+    - "tối thượng"
+
+showcase:
+  # Cooldown lệnh /khoeca (giây)
+  cooldown-seconds: 60
+
+economy:
+  # Giá gốc đã giảm 1 nửa để cân bằng Chợ Cá Biến Động (+40% tới +200%)
+  # Cá thường: 250$ - 2,000$, Boss tối đa 20,000$ (chưa tính Sốt Giá & Sổ Tay)
+  min-price: 400.0
+  max-price: 35000.0
+  nether-star-min-price: 17500.0
+  global-price-multiplier: 1.0
+  # Nút Bán Nhanh trong /banca tự bỏ qua cá đã đổi tên và Cá Ngậm Sao Nether
+  quick-sell-protect-renamed: true
+  quick-sell-protect-nether-star: true
+
+world-event:
+  enabled: true
+  initial-delay-minutes: 5
+  interval-minutes: 60
+  duration-minutes: 15
+  radius-blocks: 24
+  giant-chance-multiplier: 2.5
+  nether-star-chance-multiplier: 4.0
+  overworld-name: "world"
+  nether-name: "world_nether"
+  # Phần thưởng Top 1 / 2 / 3 Event Cá Khủng (KHÔNG cấp Coin)
+  top1-money: 400000.0
+  top2-money: 250000.0
+  top3-money: 120000.0
+
+# Cấu hình nâng cao v3.0.0 (Độ khó, Đứt dây tự nhiên, Hỏng cần, Thủy quái & Cá nướng)
+v3-mechanics:
+  # Tỉ lệ tự đứt dây trên mỗi nhịp kéo đối với cá boss/hiếm (sẽ giảm nhờ tension-resist của cần xịn)
+  random-snap-base-chance: 0.06
+  random-snap-rare-bonus: 0.06
+  # Giảm thời gian câu cho cá hiếm/Void/Boss (0.80 = giảm 20% thời gian giới hạn)
+  rare-time-multiplier: 0.85
+  # Cá tấn công trúng gây trừ thêm độ bền cần câu (tỉ lệ % trên độ bền tối đa)
+  rod-hit-damage-percent: 0.10
+  rod-hit-boss-damage-percent: 0.16
+  # Cooldown nhận buff khi ăn cá nướng (giây) để chống spam buff trong PvP
+  cooked-fish-buff-cooldown-seconds: 40
+  # Tỉ lệ kích hoạt skill đặc biệt (nhảy bật lùi / quấn xúc tu / ném đinh ba / Hải Thần)
+  special-skill-chance: 0.45
+  # Tỉ lệ kích hoạt trận Boss Đại Chiến (65 - 90 lần click) khi câu trúng cá Boss để tăng kịch tính
+  boss-marathon-chance: 0.75
+  boss-marathon-min-clicks: 65
+  boss-marathon-max-clicks: 90
+
+# Cấu hình nâng cao v4.0.0 (Tăng +50% sức mạnh Nether/End, Xuyên Khiên, AoE người xung quanh, Lôi xa bờ & Cơ chế Spam Click 500-5000)
+v4-mechanics:
+  # Tăng sức mạnh (+50% = 1.50) cho toàn bộ cá/thủy quái ở thế giới khác (Nether & The End): sát thương, phá giáp, hao cần
+  other-dimension-power-multiplier: 1.50
+  # Đòn của cá Nether/End/Boss XUYÊN KHIÊN: khiên chỉ chặn được 32% sát thương (thay vì 75%), mòn nặng & khóa khiên 4s (80 tick)
+  shield-pierce-mitigation: 0.32
+  shield-disable-ticks: 80
+  # Sát thương AoE của các chiêu Boss/Thủy quái lan sang người chơi đứng gần (bán kính tính theo block, kể cả người câu)
+  aoe-radius: 7.5
+  aoe-damage-multiplier: 0.70
+  # Lôi xuống nước kéo ra tận chỗ con cá (xa bờ): số chu kỳ 2-tick (50 = 5.0 giây kéo ra xa bờ)
+  offshore-drag-cycles: 50
+  # Cơ chế mới: Ngẫu nhiên giữa kéo từng nhịp (RHYTHM_SINGLE) và SPAM CLICK ĐIÊN CUỒNG (Boss lên tới 10,000 điểm!)
+  spam-frenzy-chance: 0.45
+  spam-min-clicks: 500
+  spam-max-clicks: 10000
+  # Điểm cộng mỗi cú click trong chế độ SPAM CLICK (tăng combo & nhân Dame theo cường hóa/phù phép/mồi)
+  spam-power-per-click: 18
+  # Thời gian đếm ngược cơ sở cho chế độ SPAM CLICK (giây, đủ để vượt 10,000 điểm khi nâng cấp cần hoặc có đồng đội hỗ trợ)
+  spam-min-seconds: 14.0
+  spam-max-seconds: 65.0
+  # Tỉ lệ thả cần gặp Thần Cai Quản Thế Giới (0.05 - 0.10 = 5% đến 10%, mặc định 7.5%)
+  deity-encounter-chance: 0.075
+  # Tỉ lệ khuất phục thành công khi vượt qua trận Thần (0.25 = 25% cơ bản, tăng tối đa 65% với mồi/cường hóa/đồng đội)
+  deity-catch-success-rate: 0.25
+  # Cho phép cá/Boss lôi thẳng người chơi xuống hồ Lava (Nether) hoặc vực The Void (The End)
+  allow-hazard-pull-lava-void: true
+
+# Cấu hình nâng cao v5.0.0 (Nhả 5s ẩn để ăn, Cá Lớn Nuốt Cá Bé, Boss mạnh hơn & khó câu hơn, Đột Biến, Thả Thính 3 stack thịt)
+v5-mechanics:
+  # Thời gian ân hạn ẩn (giây) khi đổi ô hotbar để ăn thức ăn (không hiện đồng hồ đếm ngược). Quá ngưỡng sẽ phạt bỏ cuộc!
+  hotbar-swap-grace-seconds: 7.0
+  # Xác suất làm HỎNG cần câu khi bị phạt bỏ cuộc (0.25 = 25% hỏng cần phải sửa bằng /ca suacan, không xóa vĩnh viễn)
+  abandon-lose-rod-chance: 0.25
+  # Chi phí sửa cần hỏng tính bằng tiền Vault ($) tăng dần từ bậc 1 (250,000$) tới bậc 18 (1,000,000$) — KHÔNG tốn Coin
+  broken-rod-repair-min-cost: 250000.0
+  broken-rod-repair-max-cost: 1000000.0
+  # Xác suất xảy ra sự kiện "Cá Lớn Nuốt Cá Bé" khi đang kéo cá gần xong (65% - 94% tiến độ)
+  predator-ambush-chance: 0.14
+  # Hệ số tăng sức mạnh cho Boss cá (sát thương, phá giáp, độ bền cần)
+  boss-power-multiplier: 1.35
+  # Tỉ lệ khuất phục thành công Boss cá sau khi vượt qua trận 90 click / 10,000 điểm (0.80 = 80% cơ bản, tối đa 98%)
+  boss-catch-success-rate: 0.80
+  # Tỉ lệ cơ bản cá bị Đột Biến (Hoàng Kim, Cổ Đại, Bạch Tạng, Nguyền Rủa)
+  mutation-base-chance: 0.08
+  # Số lượng thịt sống ném xuống hồ để kích hoạt Vùng Thả Thính (192 = đúng 3 stack)
+  chum-required-meat: 192
+  # Bán kính vùng Thả Thính (block)
+  chum-zone-radius: 12.0
+  # Thời lượng vùng Thả Thính (giây, mặc định 240s = 4 phút)
+  chum-zone-duration-seconds: 240
+  # Hệ số nhân tỉ lệ cá đột biến & boss khi đứng câu trong vùng Thả Thính
+  chum-mutation-multiplier: 2.2
+  chum-boss-multiplier: 1.8
+  # Boss Cá Sấu Cổ Đại leo lên bờ (2,000 HP, cắn xuyên giáp siêu đau, skill ném lên trời 100 block)
+  crocodile-max-health: 2000.0
+  crocodile-bite-damage: 10.0
+  crocodile-sky-toss-blocks: 100
+  crocodile-swallow-enabled: true
+  crocodile-swallow-range: 5.0
+  crocodile-swallow-cooldown-seconds: 16.0
+  crocodile-swallow-heal: 60.0
+
+# Cấu hình v5.5.0: Giải Đấu Câu Cá định kỳ mỗi giờ (15 phút) — Phần thưởng chỉ gồm Tiền Vault ($), Mồi & Nguyên liệu Boss (KHÔNG cấp Coin)
+tournament:
+  enabled: true
+  initial-delay-minutes: 20
+  interval-minutes: 60
+  duration-minutes: 15
+  min-participants: 1
+  top1-money: 500000.0
+  top2-money: 300000.0
+  top3-money: 150000.0
+
+# Cấu hình v5.1.0: Cường hóa Cần Câu & Giáp Cá bằng PlayerPoints (Coin) — Tối đa +10 cấp
+upgrade:
+  # Chi phí nâng cấp ngẫu nhiên 1 chỉ số (mặc định 2 Coin)
+  random-coin-cost: 2
+  # Chi phí nâng cấp chỉ định thuộc tính tăng dần từ cấp +0 đến +9 (mặc định 5 -> 10 Coin)
+  targeted-min-coin-cost: 5
+  targeted-max-coin-cost: 10
+
+# ============================================================
+# Cấu hình nâng cao v5.6.0 (Chợ Cá Biến Động, Thời Tiết/Trăng Máu,
+# Đồ Dị, Ra Khơi, Bầu Trời/Void, Rương Đắm Tàu, Thách Đấu, Chọi Cá, Axolotl)
+# ============================================================
+dynamic-market:
+  enabled: true
+  interval-minutes: 45
+  normal-min-bonus: 0.40
+  normal-max-bonus: 0.80
+  nether-end-min-bonus: 0.80
+  nether-end-max-bonus: 2.00
+
+weather-time:
+  rain-bite-speed-bonus: 0.20
+  rain-boss-chance-multiplier: 1.35
+  blood-moon-night-chance: 0.25
+  blood-moon-cursed-bonus: 1.50
+  blood-moon-boss-damage-multiplier: 1.30
+  blood-moon-sell-bonus: 0.40
+
+chaos-catches:
+  enabled: true
+  chance: 0.08
+  sea-mine-knockback: 1.05
+  fountain-min-fish: 6
+  fountain-max-fish: 8
+
+sky-void:
+  sky-min-y: 150
+  sky-pull-up-velocity: 0.85
+  sky-slow-falling-seconds: 10
+  void-teleport-interval-ms: 4200
+
+offshore-boat:
+  enabled: true
+  min-land-distance: 15
+  giant-bonus: 0.25
+  mutation-bonus: 0.25
+  boss-break-boat-chance: 0.45
+
+treasure:
+  enabled: true
+  chance: 0.06
+  sunken-chest-min-money: 5000.0
+  sunken-chest-max-money: 35000.0
+  map-min-money: 15000.0
+  map-max-money: 60000.0
+
+duel:
+  enabled: true
+  duration-seconds: 180
+  tax-rate: 0.05
+  min-bet: 5000.0
+  max-bet: 5000000.0
+
+fish-arena:
+  enabled: true
+  bet-window-seconds: 20
+  tax-rate: 0.05
+  min-bet: 1000.0
+  max-bet: 2000000.0
+
+axolotl-mount:
+  enabled: true
+  min-speed: 0.13
+  max-speed: 0.42
+
+# ============================================================
+# Cấu hình v5.7.0: Đội Quân Người Canh Giữ Biển Khơi (Sea Guardian Raid)
+# ============================================================
+sea-guardian-raid:
+  enabled: true
+  trigger-chance-on-sovereign: 1.0
+  timeout-seconds: 180
+  reward-money: 150000.0
+  lightning-damage: 6.0
+  skeleton-bow-power: 8
+  reward-rod-enabled: true
+  reward-rod-chance: 1.0
+  reward-rod-pool:
+    - "tidecaller"
+    - "abyssal_leviathan"
+    - "storm_sovereign"
+    - "kraken_emperor"
+    - "sea_guardian_relic"

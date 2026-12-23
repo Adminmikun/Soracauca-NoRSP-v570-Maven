@@ -1,0 +1,28 @@
+# ============================================================
+# Hệ thống tự sinh tên Custom 3 tầng cho cá khi câu lên
+# ============================================================
+
+prefixes:
+  TINY: ["Tí Hon", "Nhí Nhảnh", "Bé Xíu"]
+  NORMAL: ["Béo Múp", "Tươi Rói", "Nhanh Nhẹn"]
+  SMALL_MOB: ["Mập Ú", "Vây Bạc", "Khỏe Khoắn"]
+  MEDIUM_MOB: ["Trọng Lượng", "Gai Góc", "Lực Lưỡng"]
+  COW: ["Khổng Lồ", "Quái Ngư", "Sừng Sững"]
+  GOLEM: ["Đại Thủy Quái", "Bá Chủ", "Thiết Giáp"]
+  GHAST: ["Cự Ngư", "Hải Vương", "Bạo Chúa"]
+  DRAGON: ["Vạn Cân", "Thần Thoại", "Long Vương"]
+
+suffixes:
+  - "Cổ Đại"
+  - "Ánh Trăng"
+  - "Đỏ Rực"
+  - "Hung Dữ"
+  - "Lấp Lánh"
+  - "Hoàng Kim"
+  - "Băng Giá"
+  - "Vô Song"
+
+nether-star-titles:
+  - "Thần Ngư Ngậm Sao Nether"
+  - "Long Vương Ngậm Tinh Tú"
+  - "Thái Cổ Ngư Ngậm Sao Nether"

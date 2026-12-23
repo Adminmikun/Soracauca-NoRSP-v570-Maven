@@ -1,0 +1,17 @@
+# ============================================================
+# Chiêu Thức Điếu Pháp (Nhấn Shift / Ngồi khi đấu cá)
+# ============================================================
+
+skills:
+  thai_cuc:
+    name: "<#4FC3F7>Thái Cực Điếu Pháp"
+    cooldown-seconds: 12
+    description: "Giảm ngay 60% độ căng dây và đóng băng độ căng trong 2.5 giây."
+  van_co:
+    name: "<#FF8A65>Vạn Cổ Tiệt Thương"
+    cooldown-seconds: 15
+    description: "Giật một đòn sát thương cực lớn vào thanh máu cá."
+  dinh_hai:
+    name: "<#FFD54F>Định Hải Thần Châm"
+    cooldown-seconds: 14
+    description: "Làm choáng cá 3 giây, ngắt Nổi Điên, chặn đòn Táp và phá dìm oxy."

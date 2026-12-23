@@ -1,0 +1,36 @@
+name: Soracauca
+version: '${project.version}'
+main: vn.soramc.soracauca.SoracaucaPlugin
+api-version: '1.21.4'
+authors: [SoraMC]
+softdepend: [Vault, PlaceholderAPI, PlayerPoints]
+description: 'Plugin Câu Cá Vạn Cân v5.4.0 - 18 Bậc Cần, 59 Loài Cá & Boss, Co-op Câu Boss, Giáp Cá 4 Cấp, Cường Hóa Coin (+10) cho Java + Bedrock'
+
+commands:
+  soracauca:
+    description: Mở Menu chính, Công thức, Chế Giáp 4x4, Cường Hóa Coin, Sổ tay cá & lệnh Admin
+    aliases: [ca, cauca]
+    usage: /ca [menu|recipe|craft|upgrade|fish|guide|skill|view|stats|event|giverod|givebait|givedrop|givearmor|givefish|giveall|admin|reload]
+  banca:
+    description: Mở chợ bán cá, Shop Mồi, Chế Giáp 4x4 & Cường Hóa Soracauca
+    aliases: [sellfish]
+    usage: /banca
+  khoeca:
+    description: Khoe con cá đang cầm trên tay lên kênh chat toàn server
+    aliases: [showfish]
+    usage: /khoeca
+  datenca:
+    description: Đặt tên mới hoặc khôi phục tên gốc cho con cá đang cầm
+    aliases: [dattenca, renamefish]
+    usage: /datenca <tên mới|reset>
+
+permissions:
+  soracauca.use:
+    description: Quyền sử dụng các lệnh câu cá cơ bản
+    default: true
+  soracauca.rename.color:
+    description: Quyền dùng mã màu & khi đổi tên cá bằng /datenca
+    default: op
+  soracauca.admin:
+    description: Toàn quyền quản trị Soracauca (giverod, givebait, givedrop, givearmor, givefish, giveall, event, reload)
+    default: op

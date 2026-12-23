@@ -1,0 +1,1947 @@
+# ============================================================
+# Hệ sinh thái 67 Loài Cá, Thủy Quái, Boss Biển Sâu, Rồng Mây, Kỳ Nhông & Tam Đại Thần Soracauca v5.7.0 theo 8 Nhóm Quần Xã
+# ============================================================
+
+biome-groups:
+  FRESHWATER:
+    - "RIVER"
+    - "PLAINS"
+    - "FOREST"
+    - "BIRCH_FOREST"
+    - "FLOWER_FOREST"
+    - "MEADOW"
+    - "CHERRY_GROVE"
+    - "TAIGA"
+    - "SAVANNA"
+    - "SUNFLOWER_PLAINS"
+  SWAMP:
+    - "SWAMP"
+    - "MANGROVE_SWAMP"
+  FROZEN:
+    - "FROZEN_RIVER"
+    - "FROZEN_OCEAN"
+    - "DEEP_FROZEN_OCEAN"
+    - "SNOWY_PLAINS"
+    - "SNOWY_TAIGA"
+    - "SNOWY_BEACH"
+    - "ICE_SPIKES"
+  TROPICAL_SEA:
+    - "WARM_OCEAN"
+    - "LUKEWARM_OCEAN"
+    - "DEEP_LUKEWARM_OCEAN"
+    - "BEACH"
+    - "JUNGLE"
+    - "SPARSE_JUNGLE"
+    - "BAMBOO_JUNGLE"
+  DEEP_OCEAN:
+    - "OCEAN"
+    - "DEEP_OCEAN"
+    - "COLD_OCEAN"
+    - "DEEP_COLD_OCEAN"
+  CAVE:
+    - "LUSH_CAVES"
+    - "DRIPSTONE_CAVES"
+    - "DEEP_DARK"
+  NETHER_LAVA:
+    - "NETHER_WASTES"
+    - "CRIMSON_FOREST"
+    - "WARPED_FOREST"
+    - "SOUL_SAND_VALLEY"
+    - "BASALT_DELTAS"
+
+species:
+  # --- 1. NƯỚC NGỌT (FRESHWATER) ---
+  river_cod:
+    base-name: "Cá Tuyết Sông"
+    entity-type: "COD"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_cod_custom"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["FRESHWATER", "DEEP_OCEAN"]
+    weight-chance: 120
+    min-weight-kg: 0.8
+    max-weight-kg: 400.0
+    min-scale: 0.6
+    max-scale: 5.2
+    price-per-kg: 48.3
+    max-price: 1900.0
+    base-clicks: 7
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "SPEED:0:200"
+
+  golden_carp:
+    base-name: "Cá Chép Vàng Tài Lộc"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_golden_carp"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["FRESHWATER"]
+    weight-chance: 38
+    min-weight-kg: 1.2
+    max-weight-kg: 900.0
+    min-scale: 0.7
+    max-scale: 7.5
+    price-per-kg: 39.9
+    max-price: 2600.0
+    base-clicks: 9
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "LUCK:0:400"
+      - "REGENERATION:0:120"
+
+  river_catfish:
+    base-name: "Cá Trê Khổng Lồ"
+    entity-type: "COD"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_catfish"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["FRESHWATER", "SWAMP"]
+    weight-chance: 35
+    min-weight-kg: 8.0
+    max-weight-kg: 4500.0
+    min-scale: 1.1
+    max-scale: 11.0
+    price-per-kg: 26.78
+    max-price: 4000.0
+    base-clicks: 11
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "WATER_BREATHING:0:400"
+      - "HASTE:0:240"
+
+  # --- 2. ĐẦM LẦY (SWAMP) ---
+  swamp_eel:
+    base-name: "Lươn Điện Đầm Lầy"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_swamp_eel"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["SWAMP"]
+    weight-chance: 110
+    min-weight-kg: 3.0
+    max-weight-kg: 2200.0
+    min-scale: 0.9
+    max-scale: 9.5
+    price-per-kg: 49.09
+    max-price: 4700.0
+    base-clicks: 13
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "SPEED:0:300"
+      - "NIGHT_VISION:0:400"
+
+  mud_snakehead:
+    base-name: "Cá Lóc Bông Đầm Lầy"
+    entity-type: "COD"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_snakehead"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["SWAMP", "FRESHWATER"]
+    weight-chance: 45
+    min-weight-kg: 4.0
+    max-weight-kg: 3000.0
+    min-scale: 1.0
+    max-scale: 10.0
+    price-per-kg: 36.75
+    max-price: 4300.0
+    base-clicks: 12
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "STRENGTH:0:200"
+      - "WATER_BREATHING:0:300"
+
+  # --- 3. VÙNG BĂNG GIÁ (FROZEN) ---
+  frost_salmon:
+    base-name: "Cá Hồi Băng Tuyết"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_frost_salmon"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["FROZEN"]
+    weight-chance: 165
+    min-weight-kg: 2.0
+    max-weight-kg: 3500.0
+    min-scale: 0.85
+    max-scale: 10.5
+    price-per-kg: 35.52
+    max-price: 4550.0
+    base-clicks: 12
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "RESISTANCE:0:240"
+      - "SPEED:0:240"
+
+  ice_pike:
+    base-name: "Cá Măng Băng Cổ Đại"
+    entity-type: "GUARDIAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_ice_pike"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["FROZEN"]
+    weight-chance: 12
+    min-weight-kg: 40.0
+    max-weight-kg: 14000.0
+    min-scale: 2.5
+    max-scale: 14.5
+    price-per-kg: 23.28
+    max-price: 7100.0
+    base-clicks: 16
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:0:320"
+      - "RESISTANCE:0:300"
+      - "SPEED:0:300"
+
+  # --- 4. BIỂN NHIỆT ĐỚI & SAN HÔ (TROPICAL_SEA) ---
+  coral_tropical:
+    base-name: "Cá Bướm San Hô"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_tropical_custom"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["TROPICAL_SEA", "CAVE"]
+    weight-chance: 120
+    min-weight-kg: 0.5
+    max-weight-kg: 1800.0
+    min-scale: 0.55
+    max-scale: 8.5
+    price-per-kg: 20.04
+    max-price: 2000.0
+    base-clicks: 7
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "DOLPHINS_GRACE:0:300"
+
+  clown_emperor:
+    base-name: "Cá Hề Hoàng Đế"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_clown_emperor"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["TROPICAL_SEA"]
+    weight-chance: 50
+    min-weight-kg: 1.0
+    max-weight-kg: 2800.0
+    min-scale: 0.65
+    max-scale: 9.5
+    price-per-kg: 43.93
+    max-price: 4900.0
+    base-clicks: 12
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "DOLPHINS_GRACE:0:400"
+      - "LUCK:0:400"
+
+  mutant_puffer:
+    base-name: "Cá Nóc Gai Đột Biến"
+    entity-type: "PUFFERFISH"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_puffer_custom"
+    cooked-model: "fish_puffer_cooked"
+    biome-groups: ["TROPICAL_SEA", "DEEP_OCEAN"]
+    weight-chance: 32
+    min-weight-kg: 2.0
+    max-weight-kg: 6500.0
+    min-scale: 0.8
+    max-scale: 12.0
+    price-per-kg: 10.24
+    max-price: 2300.0
+    base-clicks: 9
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "WATER_BREATHING:0:600"
+      - "RESISTANCE:0:260"
+      - "ABSORPTION:0:240"
+
+  reef_barracuda:
+    base-name: "Cá Nhồng Rạn San Hô"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_barracuda"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["TROPICAL_SEA", "DEEP_OCEAN"]
+    weight-chance: 14
+    min-weight-kg: 12.0
+    max-weight-kg: 8500.0
+    min-scale: 1.4
+    max-scale: 13.0
+    price-per-kg: 22.75
+    max-price: 5100.0
+    base-clicks: 13
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SPEED:1:300"
+      - "DOLPHINS_GRACE:0:400"
+      - "STRENGTH:0:240"
+
+  # --- 5. ĐẠI DƯƠNG SÂU (DEEP_OCEAN) ---
+  # --- 5. ĐẠI DƯƠNG SÂU (DEEP_OCEAN) ---
+  stream_salmon:
+    base-name: "Cá Hồi Đại Dương"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_salmon_custom"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["FRESHWATER", "DEEP_OCEAN", "CAVE"]
+    weight-chance: 16
+    min-weight-kg: 1.5
+    max-weight-kg: 14000.0
+    min-scale: 0.7
+    max-scale: 15.0
+    price-per-kg: 6.12
+    max-price: 2200.0
+    base-clicks: 8
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SPEED:0:360"
+      - "REGENERATION:0:200"
+      - "DOLPHINS_GRACE:0:300"
+
+  abyss_guardian:
+    base-name: "Thủy Quái Biển Sâu"
+    entity-type: "GUARDIAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_abyss_guardian"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 8
+    min-weight-kg: 350.0
+    max-weight-kg: 25000.0
+    min-scale: 4.5
+    max-scale: 15.5
+    price-per-kg: 21.44
+    max-price: 9700.0
+    base-clicks: 18
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "CONDUIT_POWER:0:600"
+      - "RESISTANCE:0:360"
+      - "ABSORPTION:0:360"
+
+  kraken_squid:
+    base-name: "Mực Khổng Lồ Vực Thẳm"
+    entity-type: "GLOW_SQUID"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_kraken"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 5
+    min-weight-kg: 500.0
+    max-weight-kg: 35000.0
+    min-scale: 5.0
+    max-scale: 16.0
+    price-per-kg: 21.88
+    max-price: 12250.0
+    base-clicks: 20
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "WATER_BREATHING:0:900"
+      - "STRENGTH:0:360"
+      - "REGENERATION:0:240"
+      - "DOLPHINS_GRACE:0:400"
+
+  # --- 6. HANG ĐỘNG & VỰC TỐI (CAVE) ---
+  glow_cavefish:
+    base-name: "Cá Hang Phát Sáng"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_glow_cave"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["CAVE"]
+    weight-chance: 120
+    min-weight-kg: 1.5
+    max-weight-kg: 3200.0
+    min-scale: 0.75
+    max-scale: 10.0
+    price-per-kg: 17.06
+    max-price: 2450.0
+    base-clicks: 9
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "NIGHT_VISION:0:900"
+      - "HASTE:0:300"
+
+  sculk_angler:
+    base-name: "Cá Lồng Đèn Vực Tối"
+    entity-type: "GUARDIAN"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_sculk_angler"
+    cooked-model: "fish_puffer_cooked"
+    biome-groups: ["CAVE"]
+    weight-chance: 10
+    min-weight-kg: 200.0
+    max-weight-kg: 18000.0
+    min-scale: 3.5
+    max-scale: 15.0
+    price-per-kg: 24.32
+    max-price: 8900.0
+    base-clicks: 17
+    aggressive: true
+    lava-fish: false
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "NIGHT_VISION:0:900"
+      - "STRENGTH:0:360"
+      - "RESISTANCE:0:300"
+      - "ABSORPTION:0:300"
+
+  # --- 7. BIỂN DUNG NHAM NETHER (NETHER_LAVA) ---
+  lava_salmon:
+    base-name: "Cá Hồi Hỏa Ngục"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_lava_salmon"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 150
+    min-weight-kg: 15.0
+    max-weight-kg: 16000.0
+    min-scale: 1.8
+    max-scale: 15.0
+    price-per-kg: 22.57
+    max-price: 7450.0
+    base-clicks: 16
+    aggressive: true
+    lava-fish: true
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1200"
+      - "SPEED:1:400"
+      - "REGENERATION:0:260"
+      - "STRENGTH:0:320"
+      - "RESISTANCE:0:320"
+
+  magma_puffer:
+    base-name: "Cá Nóc Dung Nham"
+    entity-type: "PUFFERFISH"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_magma_puffer"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 75
+    min-weight-kg: 25.0
+    max-weight-kg: 12000.0
+    min-scale: 2.2
+    max-scale: 13.5
+    price-per-kg: 30.97
+    max-price: 8600.0
+    base-clicks: 17
+    aggressive: true
+    lava-fish: true
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1400"
+      - "RESISTANCE:1:360"
+      - "ABSORPTION:1:400"
+      - "STRENGTH:0:360"
+      - "HASTE:1:360"
+
+  obsidian_leviathan:
+    base-name: "Hắc Long Ngư Dung Nham"
+    entity-type: "GUARDIAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_obsidian_leviathan"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 10
+    min-weight-kg: 600.0
+    max-weight-kg: 45000.0
+    min-scale: 5.5
+    max-scale: 16.0
+    price-per-kg: 37.62
+    max-price: 24500.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: true
+    nether-star: false
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1800"
+      - "STRENGTH:1:500"
+      - "RESISTANCE:1:460"
+      - "ABSORPTION:2:500"
+      - "REGENERATION:1:260"
+      - "SPEED:1:400"
+
+  # --- 8. HUYỀN THOẠI TỐI THƯỢNG ---
+  nether_star_leviathan:
+    base-name: "Thần Ngư Ngậm Sao Nether"
+    entity-type: "SALMON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_nether_star"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: ["DEEP_OCEAN", "NETHER_LAVA", "TROPICAL_SEA", "FROZEN"]
+    weight-chance: 1
+    min-weight-kg: 12000.0
+    max-weight-kg: 88888.0
+    min-scale: 13.0
+    max-scale: 16.0
+    price-per-kg: 25.9
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "TIMING"
+    eat-effects:
+      - "ABSORPTION:2:600"
+      - "STRENGTH:1:500"
+      - "RESISTANCE:1:300"
+      - "REGENERATION:1:260"
+      - "FIRE_RESISTANCE:0:1200"
+
+  void_chorus_koi:
+    base-name: "Cá Chép Hư Không Chorus"
+    entity-type: SALMON
+    raw-material: TROPICAL_FISH
+    cooked-material: COOKED_SALMON
+    item-model: "fish_void_chorus"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: [END_VOID]
+    weight-chance: 130
+    min-weight-kg: 25.0
+    max-weight-kg: 6500.0
+    min-scale: 1.4
+    max-scale: 8.5
+    price-per-kg: 30.8
+    max-price: 5850.0
+    base-clicks: 14
+    aggressive: false
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "NONE"
+    combat-mode: TIMING
+    eat-effects:
+      - "SLOW_FALLING:0:600"
+      - "NIGHT_VISION:0:900"
+      - "SPEED:1:400"
+      - "JUMP_BOOST:1:400"
+      - "REGENERATION:0:260"
+
+  end_shulker_ray:
+    base-name: "Cá Đuối Vỏ Shulker"
+    entity-type: PHANTOM
+    raw-material: COD
+    cooked-material: COOKED_COD
+    item-model: "fish_end_shulker_ray"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: [END_VOID]
+    weight-chance: 65
+    min-weight-kg: 120.0
+    max-weight-kg: 18000.0
+    min-scale: 2.0
+    max-scale: 10.5
+    price-per-kg: 18.64
+    max-price: 6750.0
+    base-clicks: 15
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "BREACH_SLAM"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "RESISTANCE:1:420"
+      - "SLOW_FALLING:0:600"
+      - "ABSORPTION:1:460"
+      - "STRENGTH:0:400"
+      - "NIGHT_VISION:0:900"
+
+  void_phantom_eel:
+    base-name: "Lươn Bóng Ma The Void"
+    entity-type: PHANTOM
+    raw-material: SALMON
+    cooked-material: COOKED_SALMON
+    item-model: "fish_void_phantom_eel"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: [END_VOID]
+    weight-chance: 45
+    min-weight-kg: 300.0
+    max-weight-kg: 32000.0
+    min-scale: 2.5
+    max-scale: 12.0
+    price-per-kg: 21.88
+    max-price: 11400.0
+    base-clicks: 19
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "BREACH_SLAM"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "SPEED:1:500"
+      - "NIGHT_VISION:0:1200"
+      - "SLOW_FALLING:0:600"
+      - "REGENERATION:1:260"
+      - "STRENGTH:1:400"
+      - "ABSORPTION:1:400"
+
+  ender_dragon_leviathan:
+    base-name: "Thủy Long Hư Không Cổ Đại"
+    entity-type: WARDEN
+    raw-material: SALMON
+    cooked-material: COOKED_SALMON
+    item-model: "fish_ender_leviathan"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: [END_VOID]
+    weight-chance: 12
+    min-weight-kg: 2500.0
+    max-weight-kg: 120000.0
+    min-scale: 4.0
+    max-scale: 15.5
+    price-per-kg: 22.84
+    max-price: 28000.0
+    base-clicks: 26
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "BREACH_SLAM"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "STRENGTH:1:600"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:600"
+      - "SLOW_FALLING:0:900"
+      - "REGENERATION:1:300"
+      - "SPEED:1:500"
+      - "NIGHT_VISION:0:1200"
+
+  void_singularity_whale:
+    base-name: "Cá Voi Hố Đen The Void"
+    entity-type: GLOW_SQUID
+    raw-material: TROPICAL_FISH
+    cooked-material: COOKED_SALMON
+    item-model: "fish_void_whale"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: [END_VOID]
+    weight-chance: 2
+    min-weight-kg: 15000.0
+    max-weight-kg: 150000.0
+    min-scale: 7.0
+    max-scale: 16.0
+    price-per-kg: 20.12
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: true
+    overworld-only: false
+    special-ability: "TENTACLE_GRAB"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "ABSORPTION:3:800"
+      - "STRENGTH:2:600"
+      - "RESISTANCE:1:500"
+      - "REGENERATION:1:360"
+      - "SLOW_FALLING:0:1200"
+      - "SPEED:1:600"
+      - "HASTE:1:600"
+      - "NIGHT_VISION:0:1200"
+
+  tentacle_octopus:
+    base-name: "Ốc Mực Xúc Tu Khổng Lồ"
+    entity-type: SQUID
+    raw-material: COD
+    cooked-material: COOKED_COD
+    item-model: "fish_tentacle_octopus"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: [DEEP_OCEAN, TROPICAL_SEA]
+    weight-chance: 9
+    min-weight-kg: 280.0
+    max-weight-kg: 28000.0
+    min-scale: 2.0
+    max-scale: 10.5
+    price-per-kg: 27.3
+    max-price: 13100.0
+    base-clicks: 21
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "TENTACLE_GRAB"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "WATER_BREATHING:0:800"
+      - "DOLPHINS_GRACE:0:400"
+      - "REGENERATION:0:200"
+
+  drowned_trident_titan:
+    base-name: "Zombie Chết Đuối Đinh Ba Khổng Lồ"
+    entity-type: DROWNED
+    raw-material: SALMON
+    cooked-material: COOKED_SALMON
+    item-model: "fish_drowned_titan"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: [DEEP_OCEAN, FRESHWATER, SWAMP]
+    weight-chance: 8
+    min-weight-kg: 400.0
+    max-weight-kg: 34000.0
+    min-scale: 2.0
+    max-scale: 8.5
+    price-per-kg: 44.98
+    max-price: 24500.0
+    base-clicks: 22
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "TRIDENT_THROW"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "STRENGTH:0:400"
+      - "CONDUIT_POWER:0:600"
+      - "RESISTANCE:0:300"
+
+  ocean_deity_wrath:
+    base-name: "Hải Thần Nổi Giận"
+    entity-type: ALLAY
+    raw-material: TROPICAL_FISH
+    cooked-material: COOKED_SALMON
+    item-model: "fish_ocean_deity"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: [DEEP_OCEAN, TROPICAL_SEA, FRESHWATER]
+    weight-chance: 1
+    min-weight-kg: 45000.0
+    max-weight-kg: 199999.0
+    min-scale: 9.0
+    max-scale: 16.0
+    price-per-kg: 13.39
+    max-price: 35000.0
+    base-clicks: 27
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: true
+    overworld-only: true
+    special-ability: "DEITY_WRATH"
+    combat-mode: HIT_ON_BITE
+    eat-effects:
+      - "ABSORPTION:2:600"
+      - "STRENGTH:1:500"
+      - "RESISTANCE:1:300"
+      - "REGENERATION:1:260"
+      - "LUCK:2:1200"
+  # --- 9. LOÀI ĐA DẠNG MỚI v4.0.0 (AXOLOTL, SÒ/NGAO THE VOID, CÁ RỒNG ENDER, ỐC ANH VŨ, THỦY QUÁI ĐA THẾ GIỚI) ---
+  axolotl_crystal_spring:
+    base-name: "Kỳ Nhông Pha Lê Suối Ngọc"
+    entity-type: "AXOLOTL"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_axolotl_crystal"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["FRESHWATER", "CAVE"]
+    weight-chance: 28
+    min-weight-kg: 2.5
+    max-weight-kg: 4200.0
+    min-scale: 0.85
+    max-scale: 9.5
+    price-per-kg: 43.93
+    max-price: 6300.0
+    base-clicks: 13
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "PULL_DOWN"
+    combat-mode: "TIMING"
+    eat-effects:
+      - "REGENERATION:1:260"
+      - "WATER_BREATHING:0:700"
+      - "DOLPHINS_GRACE:0:400"
+      - "LUCK:0:600"
+
+  axolotl_magma_salamander:
+    base-name: "Kỳ Nhông Dung Nham Lửa Đỏ"
+    entity-type: "AXOLOTL"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_axolotl_magma"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 32
+    min-weight-kg: 35.0
+    max-weight-kg: 19000.0
+    min-scale: 1.6
+    max-scale: 12.5
+    price-per-kg: 33.34
+    max-price: 12250.0
+    base-clicks: 19
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "MAGMA_ERUPTION"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1500"
+      - "REGENERATION:1:320"
+      - "STRENGTH:1:420"
+      - "RESISTANCE:1:380"
+      - "ABSORPTION:1:460"
+      - "SPEED:1:400"
+
+  axolotl_void_starlight:
+    base-name: "Kỳ Nhông Tinh Tú Hư Không"
+    entity-type: "AXOLOTL"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_axolotl_void"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 34
+    min-weight-kg: 60.0
+    max-weight-kg: 26000.0
+    min-scale: 1.8
+    max-scale: 13.0
+    price-per-kg: 31.32
+    max-price: 14000.0
+    base-clicks: 20
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "VOID_VORTEX"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "REGENERATION:1:340"
+      - "SLOW_FALLING:0:800"
+      - "NIGHT_VISION:0:1200"
+      - "ABSORPTION:2:500"
+      - "SPEED:1:480"
+      - "RESISTANCE:1:400"
+
+  void_pearl_clam:
+    base-name: "Sò Ngọc Trai The Void"
+    entity-type: "SHULKER"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_void_pearl_clam"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 42
+    min-weight-kg: 90.0
+    max-weight-kg: 22000.0
+    min-scale: 1.4
+    max-scale: 10.5
+    price-per-kg: 31.32
+    max-price: 12700.0
+    base-clicks: 18
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "SHULKER_BARRAGE"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:540"
+      - "SLOW_FALLING:0:800"
+      - "NIGHT_VISION:0:1000"
+      - "LUCK:1:900"
+      - "REGENERATION:0:300"
+
+  void_shell_leviathan:
+    base-name: "Ngao Thạch Hư Không Khổng Lồ"
+    entity-type: "SHULKER"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_void_shell_leviathan"
+    cooked-model: "fish_puffer_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 14
+    min-weight-kg: 800.0
+    max-weight-kg: 68000.0
+    min-scale: 3.2
+    max-scale: 14.5
+    price-per-kg: 30.28
+    max-price: 25400.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "SHULKER_BARRAGE"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "RESISTANCE:2:420"
+      - "ABSORPTION:2:660"
+      - "STRENGTH:1:520"
+      - "SLOW_FALLING:0:900"
+      - "REGENERATION:1:320"
+      - "HASTE:1:500"
+      - "NIGHT_VISION:0:1200"
+
+  ender_dragon_fish:
+    base-name: "Cá Rồng Ender Hư Không"
+    entity-type: "ENDER_DRAGON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_ender_dragon"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 4
+    min-weight-kg: 1800.0
+    max-weight-kg: 160000.0
+    min-scale: 1.5
+    max-scale: 16.0
+    price-per-kg: 24.59
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: true
+    overworld-only: false
+    special-ability: "DRAGON_BREATH_BURST"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:700"
+      - "RESISTANCE:2:500"
+      - "ABSORPTION:3:900"
+      - "REGENERATION:1:400"
+      - "SPEED:1:700"
+      - "SLOW_FALLING:0:1200"
+      - "FIRE_RESISTANCE:0:1200"
+      - "NIGHT_VISION:0:1500"
+
+  nautilus_ocean:
+    base-name: "Ốc Anh Vũ Đại Dương"
+    entity-type: "NAUTILUS"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_nautilus_ocean"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["DEEP_OCEAN", "TROPICAL_SEA"]
+    weight-chance: 26
+    min-weight-kg: 12.0
+    max-weight-kg: 9500.0
+    min-scale: 1.2
+    max-scale: 11.5
+    price-per-kg: 27.91
+    max-price: 6650.0
+    base-clicks: 15
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "PULL_DOWN"
+    combat-mode: "TIMING"
+    eat-effects:
+      - "CONDUIT_POWER:0:900"
+      - "WATER_BREATHING:0:900"
+      - "DOLPHINS_GRACE:0:500"
+      - "RESISTANCE:0:360"
+
+  nautilus_zombie:
+    base-name: "Ốc Anh Vũ Zombie Cổ Đại"
+    entity-type: "ZOMBIE_NAUTILUS"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_nautilus_zombie"
+    cooked-model: "fish_puffer_cooked"
+    biome-groups: ["DEEP_OCEAN", "SWAMP"]
+    weight-chance: 11
+    min-weight-kg: 180.0
+    max-weight-kg: 32000.0
+    min-scale: 2.2
+    max-scale: 14.0
+    price-per-kg: 26.43
+    max-price: 13550.0
+    base-clicks: 21
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "TENTACLE_GRAB"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "CONDUIT_POWER:0:900"
+      - "STRENGTH:1:420"
+      - "RESISTANCE:1:400"
+      - "ABSORPTION:1:460"
+      - "NIGHT_VISION:0:900"
+
+  abyss_ancient_turtle:
+    base-name: "Rùa Biển Cổ Đại Thái Bình"
+    entity-type: "TURTLE"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_ancient_turtle"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["TROPICAL_SEA", "DEEP_OCEAN"]
+    weight-chance: 16
+    min-weight-kg: 120.0
+    max-weight-kg: 26000.0
+    min-scale: 1.8
+    max-scale: 13.0
+    price-per-kg: 24.32
+    max-price: 10950.0
+    base-clicks: 18
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "BREACH_SLAM"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "RESISTANCE:2:360"
+      - "WATER_BREATHING:0:800"
+      - "ABSORPTION:1:420"
+      - "REGENERATION:0:260"
+
+  void_moon_jelly:
+    base-name: "Sứa Ánh Trăng Hư Không"
+    entity-type: "GLOW_SQUID"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_void_moon_jelly"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 24
+    min-weight-kg: 150.0
+    max-weight-kg: 38000.0
+    min-scale: 2.2
+    max-scale: 13.5
+    price-per-kg: 43.05
+    max-price: 24500.0
+    base-clicks: 22
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "VOID_VORTEX"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SLOW_FALLING:0:900"
+      - "NIGHT_VISION:0:1200"
+      - "SPEED:1:520"
+      - "REGENERATION:1:320"
+      - "ABSORPTION:2:520"
+      - "JUMP_BOOST:1:500"
+
+  nether_strider_crab:
+    base-name: "Cua Hoàng Đế Dung Nham"
+    entity-type: "STRIDER"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_strider_crab"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 20
+    min-weight-kg: 160.0
+    max-weight-kg: 34000.0
+    min-scale: 2.0
+    max-scale: 13.5
+    price-per-kg: 28.79
+    max-price: 15300.0
+    base-clicks: 21
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "MAGMA_ERUPTION"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1600"
+      - "RESISTANCE:1:460"
+      - "STRENGTH:1:460"
+      - "ABSORPTION:2:500"
+      - "HASTE:1:480"
+      - "REGENERATION:0:300"
+
+  nether_blaze_serpent:
+    base-name: "Xà Hỏa Ngục Rực Cháy"
+    entity-type: "BLAZE"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_blaze_serpent"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 8
+    min-weight-kg: 900.0
+    max-weight-kg: 62000.0
+    min-scale: 3.5
+    max-scale: 15.0
+    price-per-kg: 32.9
+    max-price: 26250.0
+    base-clicks: 25
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "MAGMA_ERUPTION"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1800"
+      - "STRENGTH:2:520"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:600"
+      - "SPEED:1:520"
+      - "REGENERATION:1:320"
+      - "HASTE:1:500"
+  # --- 10. TAM ĐẠI THẦN CAI QUẢN THẾ GIỚI & GIÁM HỘ CAO NIÊN v4.0.0 ---
+  end_deity_sovereign:
+    base-name: "Thần Hư Không Cai Quản The End"
+    entity-type: "ENDERMAN"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_end_deity"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 1
+    min-weight-kg: 55000.0
+    max-weight-kg: 220000.0
+    min-scale: 9.5
+    max-scale: 16.0
+    price-per-kg: 12.16
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: true
+    overworld-only: false
+    special-ability: "END_DEITY_CATACLYSM"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:900"
+      - "RESISTANCE:2:600"
+      - "ABSORPTION:3:1000"
+      - "REGENERATION:2:400"
+      - "SPEED:2:800"
+      - "SLOW_FALLING:0:1400"
+      - "NIGHT_VISION:0:1800"
+      - "HASTE:2:800"
+
+  nether_deity_overlord:
+    base-name: "Hỏa Thần Địa Ngục Cai Quản Nether"
+    entity-type: "WITHER_SKELETON"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_nether_deity"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 1
+    min-weight-kg: 50000.0
+    max-weight-kg: 210000.0
+    min-scale: 9.0
+    max-scale: 16.0
+    price-per-kg: 12.78
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: true
+    overworld-only: false
+    special-ability: "NETHER_DEITY_INFERNO"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:2400"
+      - "STRENGTH:2:900"
+      - "RESISTANCE:2:600"
+      - "ABSORPTION:3:1000"
+      - "REGENERATION:2:400"
+      - "SPEED:1:800"
+      - "HASTE:2:800"
+      - "LUCK:2:1200"
+
+  elder_guardian_overlord:
+    base-name: "Giám Hộ Cao Niên Vực Thẳm"
+    entity-type: "ELDER_GUARDIAN"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_elder_guardian"
+    cooked-model: "fish_puffer_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 7
+    min-weight-kg: 1200.0
+    max-weight-kg: 72000.0
+    min-scale: 4.0
+    max-scale: 14.5
+    price-per-kg: 30.28
+    max-price: 26700.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "ELDER_GUARDIAN_CURSE"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "CONDUIT_POWER:0:1200"
+      - "WATER_BREATHING:0:1200"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:600"
+      - "STRENGTH:1:480"
+      - "DOLPHINS_GRACE:0:600"
+
+  # --- 11. 15 LOÀI CÁ & THỦY QUÁI MỚI v5.0.0 (CÂN BẰNG THƯ GIÃN + 7 KỸ NĂNG QUÁI MỚI) ---
+  golden_koi_pond:
+    base-name: "Cá Koi Hoàng Gia"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_golden_koi"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["FRESHWATER", "SWAMP"]
+    weight-chance: 35
+    min-weight-kg: 0.8
+    max-weight-kg: 18.0
+    min-scale: 0.65
+    max-scale: 2.2
+    price-per-kg: 368.46
+    max-price: 2450.0
+    base-clicks: 7
+    aggressive: false
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "NONE"
+    combat-mode: "TIMING"
+    eat-effects:
+      - "LUCK:1:600"
+      - "REGENERATION:0:180"
+
+  silver_moon_carp:
+    base-name: "Cá Chép Trăng Bạc"
+    entity-type: "COD"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_moon_carp"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["FRESHWATER", "FROZEN"]
+    weight-chance: 32
+    min-weight-kg: 1.2
+    max-weight-kg: 32.0
+    min-scale: 0.75
+    max-scale: 2.8
+    price-per-kg: 291.29
+    max-price: 2700.0
+    base-clicks: 8
+    aggressive: false
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "NONE"
+    combat-mode: "TIMING"
+    eat-effects:
+      - "NIGHT_VISION:0:900"
+      - "WATER_BREATHING:0:600"
+
+  coral_butterfly_fish:
+    base-name: "Cá Bướm Hoàng Kim"
+    entity-type: "TROPICAL_FISH"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_coral_butterfly"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["TROPICAL_SEA"]
+    weight-chance: 34
+    min-weight-kg: 0.5
+    max-weight-kg: 12.0
+    min-scale: 0.6
+    max-scale: 2.0
+    price-per-kg: 443.36
+    max-price: 2300.0
+    base-clicks: 7
+    aggressive: false
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "NONE"
+    combat-mode: "TIMING"
+    eat-effects:
+      - "DOLPHINS_GRACE:0:400"
+      - "SPEED:0:400"
+
+  storm_ray_overlord:
+    base-name: "Cá Đuối Lôi Đình Đại Dương"
+    entity-type: "PHANTOM"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_storm_ray"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["DEEP_OCEAN", "TROPICAL_SEA"]
+    weight-chance: 12
+    min-weight-kg: 320.0
+    max-weight-kg: 44000.0
+    min-scale: 2.5
+    max-scale: 13.0
+    price-per-kg: 38.94
+    max-price: 24500.0
+    base-clicks: 23
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "LIGHTNING_ARC"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SPEED:1:600"
+      - "DOLPHINS_GRACE:0:600"
+      - "STRENGTH:1:480"
+      - "RESISTANCE:0:400"
+
+  glacier_narwhal_king:
+    base-name: "Kỳ Lân Biển Băng Giá"
+    entity-type: "DOLPHIN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_glacier_narwhal"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["FROZEN", "DEEP_OCEAN"]
+    weight-chance: 10
+    min-weight-kg: 450.0
+    max-weight-kg: 58000.0
+    min-scale: 2.8
+    max-scale: 13.5
+    price-per-kg: 32.73
+    max-price: 24500.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "FROST_BIND"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "RESISTANCE:1:500"
+      - "WATER_BREATHING:0:900"
+      - "ABSORPTION:2:520"
+      - "STRENGTH:1:450"
+
+  abyss_kraken_inklord:
+    base-name: "Bạch Tuộc Hắc Ám Vực Sâu"
+    entity-type: "SQUID"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_kraken_inklord"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 9
+    min-weight-kg: 600.0
+    max-weight-kg: 68000.0
+    min-scale: 3.0
+    max-scale: 14.5
+    price-per-kg: 31.15
+    max-price: 25800.0
+    base-clicks: 25
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "INK_BLIND"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "NIGHT_VISION:0:1200"
+      - "CONDUIT_POWER:0:900"
+      - "STRENGTH:1:500"
+      - "ABSORPTION:2:540"
+
+  maelstrom_shark_tyrant:
+    base-name: "Cá Mập Xoáy Nước Bạo Chúa"
+    entity-type: "GUARDIAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_maelstrom_shark"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["DEEP_OCEAN", "TROPICAL_SEA"]
+    weight-chance: 6
+    min-weight-kg: 1200.0
+    max-weight-kg: 92000.0
+    min-scale: 4.0
+    max-scale: 15.0
+    price-per-kg: 29.75
+    max-price: 30200.0
+    base-clicks: 26
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "WHIRLPOOL_DRAG"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:540"
+      - "DOLPHINS_GRACE:0:700"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:600"
+      - "REGENERATION:1:300"
+
+  nether_pyro_eel:
+    base-name: "Lươn Lửa Luyện Ngục"
+    entity-type: "MAGMA_CUBE"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_pyro_eel"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 26
+    min-weight-kg: 80.0
+    max-weight-kg: 28000.0
+    min-scale: 1.8
+    max-scale: 12.0
+    price-per-kg: 30.8
+    max-price: 14450.0
+    base-clicks: 21
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "FLAME_SCORCH"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1800"
+      - "SPEED:1:520"
+      - "STRENGTH:1:480"
+      - "RESISTANCE:1:420"
+      - "ABSORPTION:1:500"
+
+  nether_ash_stingray:
+    base-name: "Cá Đuối Tro Tàn Hỏa Ngục"
+    entity-type: "STRIDER"
+    raw-material: "COD"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_ash_stingray"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 18
+    min-weight-kg: 220.0
+    max-weight-kg: 46000.0
+    min-scale: 2.2
+    max-scale: 13.5
+    price-per-kg: 38.15
+    max-price: 24500.0
+    base-clicks: 23
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "COUNTER_STANCE"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1800"
+      - "RESISTANCE:2:420"
+      - "STRENGTH:1:500"
+      - "ABSORPTION:2:560"
+      - "REGENERATION:1:300"
+
+  nether_soul_leech:
+    base-name: "Đỉa Hút Hồn Địa Ngục"
+    entity-type: "BLAZE"
+    raw-material: "PUFFERFISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_soul_leech"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 12
+    min-weight-kg: 480.0
+    max-weight-kg: 72000.0
+    min-scale: 2.8
+    max-scale: 14.5
+    price-per-kg: 31.32
+    max-price: 26700.0
+    base-clicks: 25
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: false
+    overworld-only: false
+    special-ability: "LIFE_SIPHON"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:2000"
+      - "REGENERATION:2:360"
+      - "STRENGTH:2:520"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:620"
+
+  nether_obsidian_wyrm:
+    base-name: "Cự Xà Hắc Diện Thạch"
+    entity-type: "HOGLIN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_obsidian_wyrm"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 5
+    min-weight-kg: 2400.0
+    max-weight-kg: 135000.0
+    min-scale: 4.5
+    max-scale: 15.5
+    price-per-kg: 26.78
+    max-price: 35000.0
+    base-clicks: 27
+    aggressive: true
+    lava-fish: true
+    void-fish: false
+    nether-star: true
+    overworld-only: false
+    special-ability: "FLAME_SCORCH"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:2400"
+      - "STRENGTH:2:660"
+      - "RESISTANCE:2:500"
+      - "ABSORPTION:3:720"
+      - "REGENERATION:1:380"
+      - "HASTE:1:600"
+
+  void_nebula_manta:
+    base-name: "Cá Đuối Tinh Vân Hư Không"
+    entity-type: "PHANTOM"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_nebula_manta"
+    cooked-model: "fish_tropical_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 22
+    min-weight-kg: 180.0
+    max-weight-kg: 44000.0
+    min-scale: 2.2
+    max-scale: 13.5
+    price-per-kg: 39.29
+    max-price: 24500.0
+    base-clicks: 23
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "WHIRLPOOL_DRAG"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SLOW_FALLING:0:1000"
+      - "NIGHT_VISION:0:1400"
+      - "SPEED:1:560"
+      - "RESISTANCE:1:480"
+      - "ABSORPTION:2:540"
+
+  void_chronos_squid:
+    base-name: "Mực Thời Không Vô Tận"
+    entity-type: "GLOW_SQUID"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_chronos_squid"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 14
+    min-weight-kg: 520.0
+    max-weight-kg: 68000.0
+    min-scale: 3.0
+    max-scale: 14.5
+    price-per-kg: 31.76
+    max-price: 26250.0
+    base-clicks: 25
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "INK_BLIND"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "SLOW_FALLING:0:1100"
+      - "NIGHT_VISION:0:1500"
+      - "HASTE:2:520"
+      - "RESISTANCE:1:500"
+      - "ABSORPTION:2:600"
+
+  void_eclipse_serpent:
+    base-name: "Xà Nhật Thực Hư Không"
+    entity-type: "ENDERMAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_eclipse_serpent"
+    cooked-model: "fish_lava_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 8
+    min-weight-kg: 1600.0
+    max-weight-kg: 115000.0
+    min-scale: 4.2
+    max-scale: 15.5
+    price-per-kg: 28.09
+    max-price: 32800.0
+    base-clicks: 27
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: false
+    overworld-only: false
+    special-ability: "COUNTER_STANCE"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:640"
+      - "RESISTANCE:2:480"
+      - "SLOW_FALLING:0:1200"
+      - "NIGHT_VISION:0:1600"
+      - "ABSORPTION:2:680"
+      - "REGENERATION:1:360"
+
+  void_abyssal_emperor:
+    base-name: "Hư Không Long Đế Cổ Đại"
+    entity-type: "WARDEN"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_abyssal_emperor"
+    cooked-model: "fish_nether_star_cooked"
+    biome-groups: ["END_VOID"]
+    weight-chance: 2
+    min-weight-kg: 22000.0
+    max-weight-kg: 190000.0
+    min-scale: 8.5
+    max-scale: 16.0
+    price-per-kg: 16.8
+    max-price: 35000.0
+    base-clicks: 28
+    aggressive: true
+    lava-fish: false
+    void-fish: true
+    nether-star: true
+    overworld-only: false
+    special-ability: "LIFE_SIPHON"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:800"
+      - "RESISTANCE:2:560"
+      - "ABSORPTION:3:900"
+      - "REGENERATION:2:380"
+      - "SLOW_FALLING:0:1400"
+      - "SPEED:1:700"
+      - "NIGHT_VISION:0:1800"
+
+  giant_crocodile:
+    base-name: "Cá Sấu Cổ Đại"
+    entity-type: "RAVAGER"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_giant_crocodile"
+    cooked-model: "fish_ocean_cooked"
+    biome-groups: ["FRESHWATER", "SWAMP", "TROPICAL_SEA", "DEEP_OCEAN"]
+    weight-chance: 14
+    min-weight-kg: 280.0
+    max-weight-kg: 18000.0
+    min-scale: 6.8
+    max-scale: 13.5
+    price-per-kg: 94.15
+    max-price: 35000.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    void-fish: false
+    nether-star: false
+    overworld-only: true
+    special-ability: "CROCODILE_LAND_BOSS"
+    combat-mode: "HIT_ON_BITE"
+    eat-effects:
+      - "STRENGTH:2:700"
+      - "RESISTANCE:1:600"
+      - "ABSORPTION:2:700"
+      - "REGENERATION:1:300"
+
+  # --- 9. LOÀI ĐẶC BIỆT v5.6.0 (AXOLOTL CƯỠI ĐƯỢC & BẦU TRỜI Y > 150) ---
+  abyssal_axolotl:
+    base-name: "Kỳ Nhông Đại Dương"
+    entity-type: "AXOLOTL"
+    raw-material: "TROPICAL_FISH"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_abyssal_axolotl"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["CAVE", "TROPICAL_SEA", "DEEP_OCEAN"]
+    weight-chance: 18
+    min-weight-kg: 15.0
+    max-weight-kg: 4500.0
+    min-scale: 0.9
+    max-scale: 3.6
+    price-per-kg: 11.38
+    max-price: 16600.0
+    base-clicks: 14
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "WATER_BREATHING:0:1200"
+      - "REGENERATION:1:240"
+
+  cloud_sky_fish:
+    base-name: "Cá Bay Mây Trắng"
+    entity-type: "PHANTOM"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_cloud_sky"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["SKY_CLOUD"]
+    weight-chance: 65
+    min-weight-kg: 2.0
+    max-weight-kg: 1200.0
+    min-scale: 0.8
+    max-scale: 4.5
+    price-per-kg: 24.5
+    max-price: 11400.0
+    base-clicks: 12
+    aggressive: false
+    lava-fish: false
+    nether-star: false
+    combat-mode: "TIMING"
+    eat-effects:
+      - "SLOW_FALLING:0:600"
+      - "SPEED:1:400"
+
+  sky_cloud_dragon:
+    base-name: "Rồng Mây Cửu Tiêu"
+    entity-type: "PHANTOM"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_sky_dragon"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["SKY_CLOUD"]
+    weight-chance: 14
+    min-weight-kg: 180.0
+    max-weight-kg: 16000.0
+    min-scale: 2.0
+    max-scale: 12.0
+    price-per-kg: 14.0
+    max-price: 35000.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "COMBAT"
+    eat-effects:
+      - "SLOW_FALLING:0:1200"
+      - "JUMP_BOOST:1:900"
+      - "SPEED:1:900"
+
+  abyssal_kraken:
+    base-name: "Bạch Tuộc Vực Sâu (Boss)"
+    entity-type: "SQUID"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_abyssal_kraken"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 12
+    min-weight-kg: 260.0
+    max-weight-kg: 18000.0
+    min-scale: 2.2
+    max-scale: 12.0
+    price-per-kg: 14.0
+    max-price: 35000.0
+    base-clicks: 24
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "COMBAT"
+    special-ability: "KRAKEN_TENTACLE_SLAM"
+    eat-effects:
+      - "WATER_BREATHING:0:1200"
+      - "NIGHT_VISION:0:1200"
+      - "STRENGTH:1:600"
+
+  thunder_eel_king:
+    base-name: "Vua Lươn Sấm Sét (Boss)"
+    entity-type: "GUARDIAN"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_thunder_eel"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["DEEP_OCEAN", "TROPICAL_SEA"]
+    weight-chance: 14
+    min-weight-kg: 180.0
+    max-weight-kg: 14000.0
+    min-scale: 1.9
+    max-scale: 10.5
+    price-per-kg: 15.0
+    max-price: 32000.0
+    base-clicks: 22
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "COMBAT"
+    special-ability: "THUNDER_CHAIN_STRIKE"
+    eat-effects:
+      - "SPEED:1:900"
+      - "HASTE:1:900"
+      - "STRENGTH:0:600"
+
+  frost_leviathan:
+    base-name: "Thủy Long Băng Giá (Boss)"
+    entity-type: "ELDER_GUARDIAN"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_frost_leviathan"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["FROZEN", "DEEP_OCEAN"]
+    weight-chance: 12
+    min-weight-kg: 320.0
+    max-weight-kg: 22000.0
+    min-scale: 2.4
+    max-scale: 12.5
+    price-per-kg: 15.5
+    max-price: 35000.0
+    base-clicks: 25
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "COMBAT"
+    special-ability: "FROST_BREATH_BITE"
+    eat-effects:
+      - "RESISTANCE:1:900"
+      - "WATER_BREATHING:0:1200"
+      - "REGENERATION:1:300"
+
+  magma_shark_titan:
+    base-name: "Cá Mập Titan Dung Nham (Boss)"
+    entity-type: "RAVAGER"
+    raw-material: "SALMON"
+    cooked-material: "COOKED_SALMON"
+    item-model: "fish_magma_shark"
+    cooked-model: "fish_salmon_cooked"
+    biome-groups: ["NETHER_LAVA"]
+    weight-chance: 11
+    min-weight-kg: 400.0
+    max-weight-kg: 26000.0
+    min-scale: 2.5
+    max-scale: 13.0
+    price-per-kg: 16.0
+    max-price: 35000.0
+    base-clicks: 26
+    aggressive: true
+    lava-fish: true
+    nether-star: true
+    combat-mode: "COMBAT"
+    special-ability: "MAGMA_TITAN_CHARGE"
+    eat-effects:
+      - "FIRE_RESISTANCE:0:1800"
+      - "STRENGTH:1:900"
+      - "RESISTANCE:1:600"
+      - "ABSORPTION:1:600"
+      - "REGENERATION:1:300"
+
+  sea_guardian_sovereign:
+    base-name: "Người Canh Giữ Biển Khơi (Boss)"
+    entity-type: "ELDER_GUARDIAN"
+    raw-material: "COD"
+    cooked-material: "COOKED_COD"
+    item-model: "fish_sea_guardian"
+    cooked-model: "fish_cod_cooked"
+    biome-groups: ["DEEP_OCEAN"]
+    weight-chance: 10
+    min-weight-kg: 450.0
+    max-weight-kg: 30000.0
+    min-scale: 2.6
+    max-scale: 13.5
+    price-per-kg: 18.0
+    max-price: 35000.0
+    base-clicks: 26
+    aggressive: true
+    lava-fish: false
+    nether-star: true
+    combat-mode: "COMBAT"
+    special-ability: "SEA_GUARDIAN_ARMY"
+    eat-effects:
+      - "CONDUIT_POWER:0:1800"
+      - "STRENGTH:1:900"
+      - "RESISTANCE:1:900"
+      - "DOLPHINS_GRACE:0:1200"
